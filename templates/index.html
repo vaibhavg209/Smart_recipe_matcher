@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Kitchen Helper</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="/static/images/logo.png" alt="Smart Kitchen Helper" class="logo">
+        <nav>
+            <ul>
+                <li>Welcome, {{ username }}</li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="/static/images/hero.jpg" alt="Delicious Recipes">
+            <div class="overlay">
+                <h1>Find the Perfect Recipe with What You Have</h1>
+                <p>Simply enter your ingredients and let our AI-powered system match you with delicious recipes.</p>
+            </div>
+        </section>
+
+        <section class="recipe-finder">
+            <h2>Enter Your Ingredients</h2>
+            <form id="ingredients-form">
+                <input type="text" id="ingredients" name="ingredients" placeholder="e.g., tomato, cheese, bread">
+                <button type="submit">Find Recipes</button>
+            </form>
+
+            <h2>Matched Recipes</h2>
+            <ul id="matched-recipes"></ul>
+
+            <h2>Missing Ingredients</h2>
+            <ul id="missing-ingredients"></ul>
+
+            <button id="purchase-btn">Purchase Missing Ingredients</button>
+
+            <h2>Chat with Recipe Bot</h2>
+            <div id="chatbox"></div>
+            <input type="text" id="chat-input" placeholder="Type your message...">
+            <button id="chat-submit">Send</button>
+
+            <ul id="purchase-links"></ul>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>
